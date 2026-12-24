@@ -1,0 +1,20 @@
+{
+  "name": "scopeguard",
+  "package": "aegvanta-scopeguard",
+  "version": "1.0.0",
+  "title": "مكتبة scopeguard للغة APL",
+  "description": "مكتبة scopeguard للغة APL. كلمات عربية للغة APL تلف حزمة scopeguard.",
+  "entry": "scopeguard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aegvanta-scopeguard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scopeguard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scopeguard"
+}
